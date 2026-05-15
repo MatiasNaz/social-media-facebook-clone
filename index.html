@@ -1,0 +1,459 @@
+<!doctype html>
+
+<html>
+  <head>
+    <title>Facebook Clone</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="css/font5/all.css" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__logo-section">
+        <div class="header__logo-icon">
+          <i class="fab fa-facebook"></i>
+        </div>
+        <div class="header__logo-search">
+          <i class="fas fa-search"></i>
+          <input type="text" placeholder="Search Facebook" />
+        </div>
+      </div>
+      <div class="header__mobile-button">
+        <i class="fas fa-bars"></i>
+      </div>
+      <div class="header__menu-tabs">
+        <div class="header__menu-tab header__menu-tab--active">
+          <i class="fas fa-home"></i>
+        </div>
+        <div class="header__menu-tab">
+          <i class="fas fa-flag">
+            <div class="header__notification-bubble">3</div>
+          </i>
+        </div>
+        <div class="header__menu-tab">
+          <i class="fas fa-tv">
+            <div class="header__notification-bubble">9+</div>
+          </i>
+        </div>
+        <div class="header__menu-tab">
+          <i class="fas fa-store"></i>
+        </div>
+        <div class="header__menu-tab">
+          <i class="fas fa-users">
+            <div class="header__notification-bubble">5</div>
+          </i>
+        </div>
+      </div>
+      <div class="header__account">
+        <div class="header__actions">
+          <img
+            src="https://randomuser.me/api/portraits/men/1.jpg"
+            class="header__user-img"
+            alt="user-profile-picture"
+          />
+          <span class="header__user-name">Matias</span>
+          <a href="#" class="header__circle-link">
+            <i class="header__circle-icon fas fa-plus"></i>
+          </a>
+          <a href="#" class="header__circle-link">
+            <i class="header__circle-icon fab fa-facebook-messenger">
+              <div class="header__notification-bubble">8</div>
+            </i>
+          </a>
+          <a href="#" class="header__circle-link">
+            <i class="header__circle-icon fas fa-bell">
+              <div class="header__notification-bubble">16</div>
+            </i>
+          </a>
+          <a href="#" class="header__circle-link">
+            <i class="header__circle-icon fas fa-angle-down"></i>
+          </a>
+        </div>
+      </div>
+    </header>
+    <section class="content-area content-area--feed">
+      <section class="sidenav">
+        <div class="sidenav__item">
+          <img
+            src="https://randomuser.me/api/portraits/men/1.jpg"
+            class="sidenav__item-img"
+          />
+          <span class="sidenav__item-title">Matias</span>
+        </div>
+        <div class="sidenav__item">
+          <div class="sidenav__item-icon">
+            <i class="fas fa-user-friends"></i>
+          </div>
+          <span class="sidenav__item-title">Friends</span>
+        </div>
+        <div class="sidenav__item">
+          <div class="sidenav__item-icon">
+            <i class="fas fa-flag"></i>
+          </div>
+          <div>
+            <span class="sidenav__item-title">Pages</span>
+            <span class="sidenav__item-title--notification">
+              <div class="sidenav__item-notification-circle"></div>
+              9 new
+            </span>
+          </div>
+        </div>
+        <div class="sidenav__item">
+          <div class="sidenav__item-icon-user-group-bg">
+            <div class="sidenav__item-icon">
+              <i class="fas fa-users"></i>
+            </div>
+          </div>
+          <div>
+            <span class="sidenav__item-title">Groups</span>
+            <span class="sidenav__item-title--notification">
+              <div class="sidenav__item-notification-circle"></div>
+              5 new
+            </span>
+          </div>
+        </div>
+        <div class="sidenav__item">
+          <div class="sidenav__item-icon">
+            <i class="fas fa-store"></i>
+          </div>
+          <span class="sidenav__item-title">Marketplace</span>
+        </div>
+        <div class="sidenav__item">
+          <div class="sidenav__item-icon-drop-down-bg">
+            <div class="sidenav__item-icon">
+              <i class="fas fa-angle-down"></i>
+            </div>
+          </div>
+          <span class="sidenav__item-title">See More</span>
+        </div>
+        <div class="sidenav__item-divider"></div>
+        <div class="sidenav__item-title--edit">Your Shortcuts</div>
+        <div class="sidenav__item">
+          <div class="sidenav__item-icon-user-group-bg--students">
+            <div class="sidenav__item-icon sidenav__item-icon--students">
+              <i class="fas fa-users"></i>
+            </div>
+          </div>
+          <span class="sidenav__item-title">Students</span>
+        </div>
+        <div class="sidenav__item">
+          <img
+            src="img/coding_img.jpg"
+            class="sidenav__item-icon-edit-squared-circle"
+          />
+          <span class="sidenav__item-title">ASAP Developers</span>
+        </div>
+        <div class="sidenav__item">
+          <img
+            src="img/programmer_img.jpg"
+            class="sidenav__item-icon-edit-circle"
+          />
+          <span class="sidenav__item-title">Codingphase</span>
+        </div>
+        <div class="sidenav__item">
+          <img
+            src="img/business_img.jpg"
+            class="sidenav__item-icon-edit-circle"
+          />
+          <span class="sidenav__item-title">Your Storefront</span>
+        </div>
+        <div class="sidenav__item">
+          <img
+            src="img/shopify_img.jpg"
+            class="sidenav__item-icon-edit-squared-circle"
+          />
+          <span class="sidenav__item-title">Shopify App</span>
+        </div>
+        <div class="sidenav__item">
+          <img
+            src="img/social_group_img.jpg"
+            class="sidenav__item-icon-edit-squared-circle"
+          />
+          <span class="sidenav__item-title">Connections</span>
+        </div>
+        <div class="sidenav__item">
+          <div class="sidenav__item-icon-drop-down-bg">
+            <div class="sidenav__item-icon">
+              <i class="fas fa-angle-down"></i>
+            </div>
+          </div>
+          <span class="sidenav__item-title">See More</span>
+        </div>
+      </section>
+      <section class="feed">
+        <div class="stories">
+          <div class="stories__wrapper">
+            <div class="stories__card">
+              <img src="img/story-img-1.jpg" class="stories__card-img" />
+              <div class="stories__card-icon">
+                <i class="fas fa-plus"></i>
+              </div>
+              <div class="stories__main-card-title">
+                <span>Create a Story</span>
+              </div>
+            </div>
+            <div class="stories__card">
+              <img src="img/story-img-2.jpg" class="stories__card-img" />
+              <div class="stories__card-profile-pic">
+                <img
+                  src="img/profile-pic-2.jpg"
+                  class="stories__card-icon--profile"
+                />
+              </div>
+              <div class="stories__user-name">
+                <span>Chase Edwards</span>
+              </div>
+            </div>
+            <div class="stories__card">
+              <img src="img/story-img-3.jpg" class="stories__card-img" />
+              <div class="stories__card-profile-pic">
+                <img
+                  src="img/profile-pic-3.jpg"
+                  class="stories__card-icon--profile"
+                />
+              </div>
+              <div class="stories__user-name">
+                <span>Brittany Sweeney</span>
+              </div>
+            </div>
+            <div class="stories__card">
+              <img src="img\paris_img.jpg" class="stories__card-img" />
+              <div class="stories__card-profile-pic">
+                <img
+                  src="https://randomuser.me/api/portraits/women/95.jpg"
+                  class="stories__card-icon--profile"
+                />
+              </div>
+              <div class="stories__user-name">
+                <span>Isabella Ferruzzi</span>
+              </div>
+            </div>
+
+            <div class="stories__card">
+              <img src="img/story-img-4.jpg" class="stories__card-img" />
+              <div class="stories__card-profile-pic">
+                <!-- Is this class necessary? -->
+                <img
+                  src="img/profile-pic-4.jpg"
+                  class="stories__card-icon--profile"
+                />
+              </div>
+              <div class="stories__user-name">
+                <span>Jake Griffin</span>
+              </div>
+            </div>
+            <div class="stories__card-next-icon-bg">
+              <div class="stories__card-next-icon">
+                <i class="fas fa-arrow-right"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="composer">
+          <div class="composer__input-area">
+            <img
+              src="https://randomuser.me/api/portraits/men/1.jpg"
+              class="composer__user-profile-img"
+              alt="user-profile-picture"
+            />
+            <input
+              type="text"
+              placeholder="What's on your mind, Matias?"
+              class="composer__search-bar"
+            />
+          </div>
+          <div class="composer__item-divider"></div>
+          <div class="composer__actions">
+            <a href="#" class="composer__action">
+              <div class="composer__icon">
+                <i class="fas fa-video"></i>
+              </div>
+              <span class="composer__actions--text">Live Video</span>
+            </a>
+            <a href="#" class="composer__action">
+              <div class="composer__icon">
+                <i class="fas fa-photo-video"></i>
+              </div>
+              <span class="composer__actions--text">Photo/Video</span>
+            </a>
+            <a href="#" class="composer__action">
+              <div class="composer__icon">
+                <i class="fas fa-laugh-beam"></i>
+              </div>
+              <span class="composer__actions--text">Feeling/Activity</span>
+            </a>
+          </div>
+        </div>
+        <div class="rooms">
+          <div class="rooms__create-btn">
+            <i class="fas fa-video rooms__video-icon"></i>
+            <span class="rooms__create-room-txt">Create Room</span>
+          </div>
+          <div class="rooms__user-avatars">
+            <div class="rooms__user-profile">
+              <img
+                src="https://randomuser.me/api/portraits/women/3.jpg"
+                class="rooms__user-img"
+              />
+              <div class="rooms__user-status"></div>
+            </div>
+            <div class="rooms__user-profile">
+              <img
+                src="https://randomuser.me/api/portraits/men/7.jpg"
+                class="rooms__user-img"
+              />
+              <div class="rooms__user-status"></div>
+            </div>
+            <div class="rooms__user-profile">
+              <img
+                src="https://randomuser.me/api/portraits/men/4.jpg"
+                class="rooms__user-img"
+              />
+              <div class="rooms__user-status"></div>
+            </div>
+            <div class="rooms__user-profile">
+              <img
+                src="https://randomuser.me/api/portraits/women/5.jpg"
+                class="rooms__user-img"
+              />
+              <div class="rooms__user-status"></div>
+            </div>
+            <div class="rooms__user-profile">
+              <img
+                src="https://randomuser.me/api/portraits/men/20.jpg"
+                class="rooms__user-img"
+              />
+              <div class="rooms__user-status"></div>
+            </div>
+            <div class="rooms__user-profile">
+              <img
+                src="https://randomuser.me/api/portraits/women/7.jpg"
+                class="rooms__user-img"
+              />
+              <div class="rooms__user-status"></div>
+            </div>
+            <div class="rooms__user-profile">
+              <img
+                src="https://randomuser.me/api/portraits/women/14.jpg"
+                class="rooms__user-img"
+              />
+              <div class="rooms__user-status"></div>
+            </div>
+            <div class="rooms__user-profile">
+              <img
+                src="https://randomuser.me/api/portraits/men/45.jpg"
+                class="rooms__user-img"
+              />
+              <div class="rooms__user-status"></div>
+            </div>
+            <div class="rooms__user-profile">
+              <img
+                src="https://randomuser.me/api/portraits/men/70.jpg"
+                class="rooms__user-img"
+              />
+              <div class="rooms__user-status"></div>
+            </div>
+            <div class="rooms__next-btn">
+              <i class="fas fa-angle-right"></i>
+            </div>
+          </div>
+        </div>
+        <div class="photopost">
+          <div class="photopost__info">
+            <div class="photopost__user-section">
+              <div class="photopost__left">
+                <img
+                  src="https://randomuser.me/api/portraits/men/44.jpg"
+                  class="photopost__user-img"
+                />
+              </div>
+              <div class="photopost__user-status"></div>
+              <div class="photopost__details">
+                <span class="photopost__name">James Dunn</span>
+                <span class="photopost__date"
+                  >March 30 at 9:04pm
+                  <i
+                    class="fas fa-user-friends photopost__user-friends-icon"
+                  ></i>
+                </span>
+              </div>
+            </div>
+            <div class="photopost__actions">
+              <i class="fas fa-ellipsis-h photopost__ellipsis-icon"></i>
+            </div>
+          </div>
+          <div class="photopost__user-input">
+            <span>
+              Alive and well.. Getting ready to run my first 10k!! God is good!!
+            </span>
+          </div>
+          <div class="photopost__post-section">
+            <img src="/img/running-img.jpg" class="photopost__img-post" />
+          </div>
+          <div class="photopost__engagement-bar">
+            <div class="photopost__stats">
+              <div class="photopost__stats--left">
+                <div class="photopost__stats-emojis">
+                  <div class="emoji-circle emoji-circle--blue">
+                    <i class="fas fa-thumbs-up"></i>
+                  </div>
+                  <div class="emoji-circle emoji-circle--red">
+                    <i class="fas fa-heart"></i>
+                  </div>
+                  <div class="emoji-circle emoji-circle--yellow">
+                    <i class="fas fa-surprise"></i>
+                  </div>
+                </div>
+                <div class="photopost__stats-reactions">3.3K</div>
+              </div>
+              <div class="photopost__stats--right">
+                <div class="photopost__stats-comments">788 Comments</div>
+                <div class="photopost__stats-shares">73 Shares</div>
+              </div>
+            </div>
+            <div class="photopost__item-divider"></div>
+            <div class="photopost__stats--wrapper">
+              <div class="photopost__stats--actions">
+                <a href="#" class="photopost__stats--actions-like">
+                  <i class="fas fa-thumbs-up"></i>
+                  <span class="photopost__actions--like">Like</span>
+                </a>
+                <a href="#" class="photopost__stats--actions-comment">
+                  <i class="fas fa-comment-alt"></i>
+                  <span class="photopost__actions--comment">Comment</span>
+                </a>
+                <a href="#" class="photopost__stats--actions-share">
+                  <i class="fas fa-share"></i>
+                  <span class="photopost__stats--actions--share">Share</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="floatingmsg">
+        <div class="floatingmsg__bubble">
+          <img src="https://randomuser.me/api/portraits/men/48.jpg" />
+          <div class="floatingmsg__notification">1</div>
+        </div>
+        <div class="floatingmsg__bubble">
+          <img src="https://randomuser.me/api/portraits/men/7.jpg" />
+          <div class="floatingmsg__notification">5</div>
+        </div>
+        <div class="floatingmsg__bubble">
+          <img src="https://randomuser.me/api/portraits/women/66.jpg" />
+          <div class="floatingmsg__notification">3</div>
+        </div>
+        <div class="floatingmsg__bubble">
+          <img src="https://randomuser.me/api/portraits/men/4.jpg" />
+          <div class="floatingmsg__notification">2</div>
+        </div>
+        <div class="floatingmsg__bubble">
+          <div class="fas fa-edit"></div>
+        </div>
+      </section>
+    </section>
+  </body>
+</html>
